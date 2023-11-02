@@ -180,7 +180,10 @@ que implican la integración regular de código y la implementación rápida y s
 
 En este contexto, **Jenkins** se utiliza para automatizar todo el proceso de CI/CD. Jenkins se aloja en un servidor 
 **EC2 de AWS** y está vinculado a un repositorio de GitHub. Cuando se realiza un pull request a la rama dev, GitHub 
-notifica a Jenkins a través de un webhook para iniciar el proceso de construcción y despliegue.
+notifica a Jenkins a través de un webhook para iniciar el proceso de construcción y despliegue. A continuación se presenta 
+una captura de pantalla de la consola de administración de Jenkins:
+
+![Jenkins admin console](https://files-manager-jp.s3.us-east-2.amazonaws.com/jenkins.png)
 
 El proceso de despliegue se detalla en el Jenkinsfile que se encuentra en el repositorio del proyecto. En este archivo, 
 se define un pipeline que incluye una etapa denominada 'Deploy'. Durante esta etapa, se detienen y eliminan cualquier 
