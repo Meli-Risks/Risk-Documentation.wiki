@@ -1,5 +1,3 @@
-# **Documentación Técnica**
-
 *Última Actualización: Noviembre de 2023*
 
 ---
