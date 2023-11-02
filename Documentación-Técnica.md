@@ -28,8 +28,8 @@
     - [4.2. Capa de aplicación](#43-capa-de-aplicación)
 
 5. [**Despliegue y Arquitectura**](#5-despliegue-y-arquitectura)
-    - [**5.1. Implementación de CI/CD utilizando Jenkins, Docker y AWS**](#51-implementación-de-cicd-utilizando-jenkins-docker-y-aws)
-    - [**5.2. Arquitectura del sistema**](#52-arquitectura-del-sistema)
+    - [5.1. Implementación de CI/CD utilizando Jenkins, Docker y AWS](#51-implementación-de-cicd-utilizando-jenkins-docker-y-aws)
+    - [5.2. Arquitectura del sistema](#52-arquitectura-del-sistema)
 
 6. [**Pruebas y Evaluación**](#6-pruebas-y-evaluación)
     - [6.1. Pruebas End-to-End con Karate](#61-pruebas-end-to-end-con-karate)
