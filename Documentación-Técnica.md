@@ -230,11 +230,11 @@ lo que facilita la escritura y comprensión de las pruebas.
 El código fuente para estas pruebas se encuentra en el repositorio [**Risk-App-Test**](https://github.com/Meli-Risks/Risk-App-Test).
 Este repositorio contiene todos los scripts de prueba escritos para el proyecto, organizados y listos para ser ejecutados.
 
-Karate summary:
+Test summary:
 
 ![Tests summary](https://files-manager-jp.s3.us-east-2.amazonaws.com/test.summary.png)
 
-Test summary:
+Karate summary:
 
 ![Tests](https://files-manager-jp.s3.us-east-2.amazonaws.com/karate-tests.png)
 
